@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "soul-consensus": {
+      "command": "python",
+      "args": ["scripts/soul_mcp.py"]
+    }
+  }
+}

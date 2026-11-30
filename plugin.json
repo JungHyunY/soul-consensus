@@ -1,0 +1,21 @@
+{
+  "name": "soul-consensus",
+  "displayName": "Soul-Consensus",
+  "version": "1.0.0",
+  "description": "Persistent partner persona, architectural consensus locking, and session capsule distillation for AI coding assistants.",
+  "author": {
+    "name": "JungHyunY"
+  },
+  "repository": "https://github.com/JungHyunY/soul-consensus",
+  "license": "MIT",
+  "keywords": [
+    "soul-consensus",
+    "mcp",
+    "fastmcp",
+    "context-continuity",
+    "persona",
+    "architecture-consensus",
+    "ai-agent",
+    "sqlite"
+  ]
+}
