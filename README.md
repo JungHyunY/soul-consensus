@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg)](https://www.python.org/)
 [![Protocol: FastMCP](https://img.shields.io/badge/Protocol-FastMCP-orange.svg)](https://github.com/jlowin/fastmcp)
+[![soul-consensus MCP server](https://glama.ai/mcp/servers/JungHyunY/soul-consensus/badges/score.svg)](https://glama.ai/mcp/servers/JungHyunY/soul-consensus)
 
 Persistent partner persona, architectural consensus locking, and session capsule distillation for AI coding assistants.
 
