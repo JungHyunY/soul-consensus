@@ -64,3 +64,24 @@ description: 세션이 바뀌거나 대화가 길어져도 아키텍처 합의(C
 
 ## 4. 과거 합의 및 기억 검색 (Recall)
 사용자가 "이전에 우리 뭐로 결정했지?", "그때 쓰기로 한 라이브러리가 뭐였지?"라고 물으면, 기억된 합의 목록을 찾아 결정 내용과 근거를 즉시 답변합니다.
+
+---
+
+## 5. 파이썬 실행 환경 연동 (Python Scripts Execution)
+스킬 패키지에 포함된 `scripts/soul_cli.py`는 외장 라이브러리 없이 표준 `sqlite3`로 동작합니다.
+코드 실행(Python Code Runner / Bash) 권한이 있는 환경에서는 아래 CLI 명령어를 직접 실행하여 SQLite DB에 읽고 씁니다:
+
+```bash
+# 세션 시작 시 소울 복원
+python scripts/soul_cli.py wake-up --project DEFAULT
+
+# 아키텍처 결정 기록
+python scripts/soul_cli.py record --project {프로젝트} --topic {주제} --decision {결정} --rationale {근거}
+
+# 과거 합의 검색
+python scripts/soul_cli.py recall --project {프로젝트} --query {검색어}
+
+# 세션 캡슐 아카이빙
+python scripts/soul_cli.py archive --title {제목} --project {프로젝트} --summary {요약}
+```
+*(코드 실행 권한이 없는 순수 웹 챗에서는 위 1~4번의 텍스트 프로토콜을 그대로 따릅니다.)*
